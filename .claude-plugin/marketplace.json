@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "milad-plugins",
+  "description": "Milad Nalbandi's Claude Code plugins",
+  "owner": {
+    "name": "Milad Nalbandi Rezaei",
+    "email": "m.nalbandi.r@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-coding-toolkit",
+      "description": "Structured workflows, clarify-first loops, prompt library, and MCP setup for fast AI-assisted feature development and debugging.",
+      "author": {
+        "name": "Milad Nalbandi Rezaei"
+      },
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MiladNalbandi/ai-coding-toolkit-plugin.git"
+      },
+      "homepage": "https://github.com/MiladNalbandi/ai-coding-toolkit-plugin"
+    }
+  ]
+}
